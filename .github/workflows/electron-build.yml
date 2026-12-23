@@ -39,10 +39,10 @@ jobs:
         # Usamos curl para descargar un archivo ZIP llamado archivos.zip y unzip para extraerlo
         # IMPORTANTE: Reemplaza "URL_AQUI" por el enlace de descarga directa de tu archivos.zip
         run: |
-          curl -L "https://happyarchivos.storage.googleapis.com/archivos.zip?x-goog-signature=10415d22900edefcd3921f5ff840b1fa1b9f22609cf37f539cdc4d39998677cfacde5d839c9adfa6e15c2853750a90d48eb5df95802e9074c8e638d4e6f6af98d214896cdf9e2cd545e185f59f8
-e2bec49020396e5f2cf476d697fa409880a4198205579c5be8134e6e16115a5b896e9be00a7f104f34256125c2315857b6703de974f13d6fe6dc5dcfd5141c6584c2f5aa21510a0ca60f37c398b005831f5bf92faabfe9adcfc1156ba1e096d82d5a7a55f189d0243e337134e0b2b5c86fa9a80ee2dec9a45c
-da734d95beae62a5aefea6eba786c48c98e060307c0ad6ddab4b7d2dfa9e10d03a07d2476e2c0267d5541f293a50710daca1da02d44aedde5a1&x-goog-algorithm=GOOG4-RSA-SHA256&x-goog-credential=signer-zip%40project-7db62ee4-e9f0-4ec2-99f.iam.gserviceaccount.com%2F2026
-1223%2Fus-central1%2Fstorage%2Fgoog4_request&x-goog-date=20261223T174219Z&x-goog-expires=900&x-goog-signedheaders=host" -o archivos.zip
+          curl -L "https://happyarchivos.storage.googleapis.com/archivos.zip?x-goog-signature=8a22db56bf4e3bbe4c295d2e8a8bd85932bb7b188b35505c91e20159d3b7b8179107339e2f5463425b57f12f3694f4c0e227241a8303f1aa8e24db7fd17d09e5b690187591ebd66fb63fda65f553c79df50732f
+4b97d18b45eac6ccbb0740c7f9d52b814bb9b6dec011f76925a7711ff614a8bb61e4853e4d4e25c3a4663d3026e9924bbb7c61fa7927b4d722c705dbaa4d4cf7b2e5ac033420697ff62838a4c8ae9f09c4b35f30e5e8801f7445bbfda3408d10c5f8f1a95479d9deb582786a4d5852b65d3b3a3d302acbb737
+151c9d6f165f48f3786aca5bf2fd34001b384d2c1d0029723a67e30696918b7d97ca25708969d69e6f2a6b61b82c7079f83276c&x-goog-algorithm=GOOG4-RSA-SHA256&x-goog-credential=signer-zip%40project-7db62ee4-e9f0-4ec2-99f.iam.gserviceaccount.com%2F20261223%2Fus-ce
+ntral1%2Fstorage%2Fgoog4_request&x-goog-date=20261223T174953Z&x-goog-expires=3600&x-goog-signedheaders=host" -o archivos.zip
           # Crea el directorio public si no existe y extrae el zip dentro. 
           # Al descomprimir se creará la carpeta public/assets porque está dentro del zip
           unzip -o archivos.zip -d public
