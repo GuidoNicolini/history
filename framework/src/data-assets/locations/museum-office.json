@@ -1,0 +1,20 @@
+{
+  "id": 2202,
+  "name": "Morgan's Office",
+  "type": 40,
+  "images": [
+    {
+      "type": "thumbnail",
+      "url": "assets/img/locations/room/museum-morgan-office.webp"
+    }
+  ],
+  "url": "location/2202",
+  "backUrl": "location/220",
+  "isAvailable": true,
+  "isVisible": true,
+  "lastTimeVisited": 0,
+  "styleClass": [],
+  "conditionsAvailable": [],
+  "conditionsVisible": [10000020],
+  "subLocations": [2203]
+}

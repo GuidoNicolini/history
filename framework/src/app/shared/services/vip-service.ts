@@ -9,18 +9,18 @@ export class VipService {
   public vipChanges$ = new BehaviorSubject<void>(undefined);
 
   vips: vip[] = [
-    { level: 1, value: true },
-    { level: 2, value: true },
-    { level: 3, value: true },
-    { level: 4, value: true },
-    { level: 5, value: true },
+    { level: 1, value: false  },
+    { level: 2, value: false },
+    { level: 3, value: false },
+    { level: 4, value: false },
+    { level: 5, value: false },
   ];
 
-  private clave1Hash: number = -391702975;
-  private clave2Hash: number = -1852384322;
-  private clave3Hash: number = -1060003304;
-  private clave4Hash: number = -1363054400;
-  private clave5Hash: number = 1212695418;
+  private clave1Hash: number = 438077321;
+  private clave2Hash: number = -1923103776;
+  private clave3Hash: number = 1904196625;
+  private clave4Hash: number = -506242934;
+  private clave5Hash: number = -63571032;
 
 
   private hashString(str: string): number {

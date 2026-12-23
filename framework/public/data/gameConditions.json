@@ -56,6 +56,13 @@
     "value": 1
   },
   {
+    "id": 12000049,
+    "type": "activation",
+    "target": "cafe0010",
+    "operator": ">=",
+    "value": 3
+  },
+  {
     "id": 12000009,
     "type": "activation",
     "target": "dad0002",
@@ -241,6 +248,20 @@
     "id": 12000038,
     "type": "activation",
     "target": "morgan0002",
+    "operator": ">=",
+    "value": 1
+  },
+  {
+    "id": 12000047,
+    "type": "activation",
+    "target": "morgan0005",
+    "operator": ">=",
+    "value": 1
+  },
+  {
+    "id": 12000048,
+    "type": "activation",
+    "target": "morgan0007",
     "operator": ">=",
     "value": 1
   },
@@ -1316,11 +1337,25 @@
     "value": 30
   },
   {
+    "id": 706,
+    "type": "stat-hero",
+    "target": "charisma",
+    "operator": ">=",
+    "value": 40
+  },
+  {
     "id": 700,
     "type": "stat-hero",
     "target": "charisma",
     "operator": ">=",
     "value": 5
+  },
+  {
+    "id": 707,
+    "type": "stat-hero",
+    "target": "charisma",
+    "operator": ">=",
+    "value": 50
   },
   {
     "id": 301,
@@ -2170,6 +2205,20 @@
     "value": 1
   },
   {
+    "id": 10000031,
+    "type": "flag",
+    "target": "mayor_path",
+    "operator": "==",
+    "value": "false"
+  },
+  {
+    "id": 10000030,
+    "type": "flag",
+    "target": "mayor_path",
+    "operator": "==",
+    "value": "true"
+  },
+  {
     "id": 10000007,
     "type": "flag",
     "target": "meet_dad",
@@ -2238,6 +2287,13 @@
     "target": "meet_dad",
     "operator": "==",
     "value": "false"
+  },
+  {
+    "id": 10029,
+    "type": "stat-npc",
+    "target": "19:arousal",
+    "operator": ">=",
+    "value": 100
   },
   {
     "id": 10000,
@@ -2413,6 +2469,27 @@
     "target": "2:level",
     "operator": "<",
     "value": 7
+  },
+  {
+    "id": 10028,
+    "type": "stat-npc",
+    "target": "12:arousal",
+    "operator": ">=",
+    "value": 100
+  },
+  {
+    "id": 10000033,
+    "type": "flag",
+    "target": "morgan_infidelity",
+    "operator": "==",
+    "value": "false"
+  },
+  {
+    "id": 10000032,
+    "type": "flag",
+    "target": "morgan_infidelity",
+    "operator": "==",
+    "value": "true"
   },
   {
     "id": 10000018,

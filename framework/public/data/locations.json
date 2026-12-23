@@ -990,7 +990,9 @@
     "isAvailable": true,
     "isVisible": true,
     "lastTimeVisited": 0,
-    "styleClass": [],
+    "styleClass": [
+      "romantic"
+    ],
     "conditionsAvailable": [
       5,
       3
@@ -1595,6 +1597,53 @@
     ]
   },
   {
+    "id": 2401,
+    "name": "Cassie's Apartment",
+    "type": 30,
+    "images": [
+      {
+        "type": "thumbnail",
+        "url": "assets/img/locations/apartment/cassie-depa-door.webp"
+      }
+    ],
+    "url": "location/2401",
+    "backUrl": "location/240",
+    "isAvailable": true,
+    "isVisible": true,
+    "lastTimeVisited": 0,
+    "styleClass": [],
+    "conditionsAvailable": [],
+    "conditionsVisible": [],
+    "subLocations": [
+      2431
+    ]
+  },
+  {
+    "id": 2431,
+    "name": "Fuck her",
+    "type": 40,
+    "images": [
+      {
+        "type": "thumbnail",
+        "url": "assets/img/locations/room/cassie-fuck-depa-1.webp"
+      }
+    ],
+    "url": "location/2431",
+    "backUrl": "location/2401",
+    "isAvailable": true,
+    "isVisible": true,
+    "lastTimeVisited": 0,
+    "styleClass": [
+      "romantic"
+    ],
+    "conditionsAvailable": [
+      10027,
+      203
+    ],
+    "conditionsVisible": [],
+    "subLocations": []
+  },
+  {
     "id": 30,
     "name": "Commercial distric",
     "type": 10,
@@ -1638,7 +1687,10 @@
       3005,
       10000009
     ],
-    "subLocations": []
+    "subLocations": [
+      2401,
+      2402
+    ]
   },
   {
     "id": 20,
@@ -1867,6 +1919,26 @@
     ]
   },
   {
+    "id": 2402,
+    "name": "Kimmy's Apartment",
+    "type": 30,
+    "images": [
+      {
+        "type": "thumbnail",
+        "url": "assets/img/locations/apartment/kimmy-depa-door.webp"
+      }
+    ],
+    "url": "location/2402",
+    "backUrl": "location/240",
+    "isAvailable": true,
+    "isVisible": true,
+    "lastTimeVisited": 0,
+    "styleClass": [],
+    "conditionsAvailable": [],
+    "conditionsVisible": [],
+    "subLocations": []
+  },
+  {
     "id": 1007,
     "name": "Kitchen",
     "type": 40,
@@ -1966,6 +2038,56 @@
     "subLocations": []
   },
   {
+    "id": 2203,
+    "name": "Fuck Morgan",
+    "type": 40,
+    "images": [
+      {
+        "type": "thumbnail",
+        "url": "assets/img/locations/activities/museum-morgan-office-fun.webp"
+      }
+    ],
+    "url": "location/2203",
+    "backUrl": "location/220",
+    "isAvailable": true,
+    "isVisible": true,
+    "lastTimeVisited": 0,
+    "styleClass": [
+      "romantic"
+    ],
+    "conditionsAvailable": [
+      10028
+    ],
+    "conditionsVisible": [
+      10000032
+    ],
+    "subLocations": []
+  },
+  {
+    "id": 2202,
+    "name": "Morgan's Office",
+    "type": 40,
+    "images": [
+      {
+        "type": "thumbnail",
+        "url": "assets/img/locations/room/museum-morgan-office.webp"
+      }
+    ],
+    "url": "location/2202",
+    "backUrl": "location/220",
+    "isAvailable": true,
+    "isVisible": true,
+    "lastTimeVisited": 0,
+    "styleClass": [],
+    "conditionsAvailable": [],
+    "conditionsVisible": [
+      10000020
+    ],
+    "subLocations": [
+      2203
+    ]
+  },
+  {
     "id": 220,
     "name": "Museum",
     "type": 20,
@@ -1992,7 +2114,8 @@
       2231,
       2232,
       2234,
-      2201
+      2201,
+      2202
     ]
   },
   {

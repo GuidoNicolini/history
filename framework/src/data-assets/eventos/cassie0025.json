@@ -1,0 +1,63 @@
+{
+  "id": "cassie0025",
+  "type": 3,
+  "location": 2001,
+  "probability": 100,
+  "numberOfTimesActivated": 0,
+  "cooldownDuration": 0,
+  "lastDayActivated": 0,
+  "cubes": [
+    {
+      "id": 1,
+      "type": "text",
+      "order": 1,
+      "probability": 100,
+      "styleClass": [],
+      "text": "Some shifts here at the café are a total blur. Want to come by my apartment every now and then—no rush, no clock watching, just us?",
+      "character": 7
+    },
+    {
+      "id": 2,
+      "type": "text",
+      "order": 2,
+      "probability": 100,
+      "styleClass": [],
+      "text": "I'd really like that.",
+      "character": 1
+    },
+    {
+      "id": 3,
+      "type": "text",
+      "order": 3,
+      "probability": 100,
+      "styleClass": [],
+      "text": "Cassie hands over her apartment address so you can drop by after hours.",
+      "character": 500
+    },
+    {
+      "id": 4,
+      "type": "button",
+      "order": 4,
+      "probability": 100,
+      "styleClass": [],
+      "text": "Continue",
+      "conditions": [],
+      "cubeAction": {
+        "type": "redirection",
+        "value": "location/2001"
+      }
+    }
+  ],
+  "conditions": [
+    12000049,
+    1,
+    13000000
+  ],
+  "effects": [
+    1001006,
+    2016,
+    7007,
+    2002,
+    3007
+  ]
+}

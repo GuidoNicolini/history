@@ -1,0 +1,7 @@
+{
+  "id": 10000031,
+  "type": "flag",
+  "target": "mayor_path",
+  "operator": "==",
+  "value": "false"
+}

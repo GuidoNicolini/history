@@ -13,7 +13,7 @@
   "isAvailable": true,
   "isVisible": true,
   "lastTimeVisited": 0,
-  "styleClass": [],
+  "styleClass": ["romantic"],
   "conditionsAvailable": [5,3],
   "conditionsVisible": [203],
   "subLocations": []

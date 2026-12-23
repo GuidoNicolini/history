@@ -1,0 +1,93 @@
+{
+  "id": "morgan0008",
+  "type": 3,
+  "location": 220,
+  "probability": 100,
+  "numberOfTimesActivated": 0,
+  "cooldownDuration": 0,
+  "lastDayActivated": 0,
+  "cubes": [
+    {
+      "id": 1,
+      "type": "text",
+      "order": 1,
+      "probability": 100,
+      "styleClass": [],
+      "text": "The moment Morgan spots you at the museum entrance, her tense posture and guarded expression betray her discomfort.",
+      "character": 500
+    },
+    {
+      "id": 2,
+      "type": "text",
+      "order": 2,
+      "probability": 100,
+      "styleClass": [],
+      "text": "She edges closer, scanning the room to be sure no one is within earshot.",
+      "character": 500
+    },
+    {
+      "id": 3,
+      "type": "text",
+      "order": 3,
+      "probability": 100,
+      "styleClass": [],
+      "text": "Listen... the other day? I don't know what got into me. I crossed a line I had no business crossing.",
+      "character": 12
+    },
+    {
+      "id": 4,
+      "type": "text",
+      "order": 4,
+      "probability": 100,
+      "styleClass": [],
+      "text": "You didn't cross anything bad, Morgan. It was unreal—I had an amazing time.",
+      "character": 1
+    },
+    {
+      "id": 5,
+      "type": "text",
+      "order": 5,
+      "probability": 100,
+      "styleClass": [],
+      "text": "It's not that simple... I... Dammit, I don't even know what I'm doing here.",
+      "character": 12
+    },
+    {
+      "id": 6,
+      "type": "button",
+      "order": 6,
+      "probability": 100,
+      "styleClass": [],
+      "text": "Let's keep going and see where this leads.",
+      "conditions": [],
+      "cubeAction": {
+        "type": "boolFlag",
+        "value": "morgan_infidelity:true:220"
+      }
+    },
+    {
+      "id": 7,
+      "type": "button",
+      "order": 7,
+      "probability": 100,
+      "styleClass": [],
+      "text": "Let's pretend it never happened and forget everything.",
+      "conditions": [],
+      "cubeAction": {
+        "type": "boolFlag",
+        "value": "mayor_path:true:220"
+      }
+    }
+  ],
+  "conditions": [
+    3,
+    13000000,
+    12000048
+  ],
+  "effects": [
+    2002,
+    2002,
+    2002,
+    2002
+  ]
+}

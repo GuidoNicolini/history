@@ -66,6 +66,23 @@ export class CubeActionService {
         break;
       }
 
+      case 'boolFlag': {
+        if (typeof action.value === 'string' && action.value.includes(':')) {
+          const [flagName, boolString, locationString] = action.value.split(':');
+          const normalizedBool = boolString?.trim().toLowerCase();
+          const locationId = locationString !== undefined ? parseInt(locationString.trim(), 10) : NaN;
+
+          if (flagName.trim() && (normalizedBool === 'true' || normalizedBool === 'false')) {
+            this.storyState.setFlag(flagName.trim(), normalizedBool === 'true');
+
+            if (!isNaN(locationId)) {
+              this.router.navigate([`location/${locationId}`]);
+            }
+          }
+        }
+        break;
+      }
+
       case 'cheats': {
         this.storyState.setFlag('cheat_on', true);
         break;

@@ -1,0 +1,136 @@
+{
+  "id": "morgan0006",
+  "type": 3,
+  "location": 220,
+  "probability": 100,
+  "numberOfTimesActivated": 0,
+  "cooldownDuration": 0,
+  "lastDayActivated": 0,
+  "cubes": [
+    {
+      "id": 1,
+      "type": "text",
+      "order": 1,
+      "probability": 100,
+      "styleClass": [],
+      "text": "You step into the museum and immediately catch Morgan's gaze. She finishes coaching a staff member and strides over to you.",
+      "character": 500
+    },
+    {
+      "id": 2,
+      "type": "text",
+      "order": 2,
+      "probability": 100,
+      "styleClass": [],
+      "text": "Hey, you free? It's pretty slow today and I've got some downtime. Want to catch a movie with me? Like I promised, it's on the house. Well, the house being the museum, but you get the gist, haha.",
+      "character": 12
+    },
+    {
+      "id": 3,
+      "type": "text",
+      "order": 3,
+      "probability": 100,
+      "styleClass": [],
+      "text": "Sure, I've got time.",
+      "character": 1
+    },
+    {
+      "id": 4,
+      "type": "text",
+      "order": 4,
+      "probability": 100,
+      "styleClass": [],
+      "text": "The museum's cinema is empty except for some old guy in the front row using it as a nap spot, so you and Morgan settle in the back for some privacy.",
+      "character": 500
+    },
+    {
+      "id": 5,
+      "type": "text",
+      "order": 5,
+      "probability": 100,
+      "styleClass": [],
+      "text": "The catalog's really expanded.",
+      "character": 1
+    },
+    {
+      "id": 6,
+      "type": "text",
+      "order": 6,
+      "probability": 100,
+      "styleClass": [],
+      "text": "It has. People love it, and it pushes us to keep improving. I always enjoy watching one of these after closing time.",
+      "character": 12
+    },
+    {
+      "id": 7,
+      "type": "text",
+      "order": 7,
+      "probability": 100,
+      "styleClass": [],
+      "text": "I'll be honest, I used to doubt museum movies, but I've grown to love them.",
+      "character": 1
+    },
+    {
+      "id": 8,
+      "type": "text",
+      "order": 8,
+      "probability": 100,
+      "styleClass": [],
+      "text": "You're not the only one. Once they see how gritty, intense, and arousing these stories are, visitors really connect with this art.",
+      "character": 12
+    },
+    {
+      "id": 9,
+      "type": "text",
+      "order": 9,
+      "probability": 100,
+      "styleClass": [],
+      "text": "As the movie plays, Morgan fidgets beside you, stealing glances your way, her breath becoming noticeably uneven.",
+      "character": 500
+    },
+    {
+      "id": 10,
+      "type": "image",
+      "order": 10,
+      "probability": 100,
+      "styleClass": [],
+      "image": "assets/img/eventos/npc/morgan/morgan-into-cinema.webp"
+    },
+    {
+      "id": 11,
+      "type": "text",
+      "order": 11,
+      "probability": 100,
+      "styleClass": [],
+      "text": "Come with me to my office? Please.",
+      "character": 12
+    },
+    {
+      "id": 12,
+      "type": "button",
+      "order": 12,
+      "probability": 100,
+      "styleClass": [],
+      "text": "Follow her",
+      "conditions": [],
+      "cubeAction": {
+        "type": "launchevento",
+        "value": "morgan0007"
+      }
+    }
+  ],
+  "conditions": [
+    13000000,
+    12000047,
+    3
+  ],
+  "effects": [
+    2043,
+    2002,
+    2002,
+    2002,
+    2002,
+    3012,
+    3012
+  ]
+}

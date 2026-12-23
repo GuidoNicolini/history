@@ -1,0 +1,66 @@
+{
+  "id": "morganOffice0006",
+  "type": 3,
+  "location": 2203,
+  "probability": 100,
+  "numberOfTimesActivated": 0,
+  "cooldownDuration": 0,
+  "lastDayActivated": 0,
+  "cubes": [
+    {
+      "id": 1,
+      "type": "text",
+      "order": 1,
+      "probability": 100,
+      "styleClass": [],
+      "text": "With a rare pocket of free time, Morgan locks the office door, ready to have some fun with you",
+      "character": 500
+    },
+    {
+      "id": 2,
+      "type": "video",
+      "order": 2,
+      "probability": 100,
+      "styleClass": [],
+      "video": "assets/videos/morgan/office/morgan-office-fun-6.webm"
+    },
+    {
+      "id": 3,
+      "type": "button",
+      "order": 3,
+      "probability": 100,
+      "styleClass": [],
+      "text": "Cum",
+      "conditions": [],
+      "cubeAction": {
+        "type": "redirection",
+        "value": "location/220"
+      }
+    }
+  ],
+  "conditions": [
+    6,
+    10000032
+  ],
+  "effects": [
+    4012,
+    4012,
+    4012,
+    4012,
+    4012,
+    4012,
+    4012,
+    4012,
+    4012,
+    4012,
+    2005,
+    2005,
+    2005,
+    2005,
+    5012,
+    2011,
+    1001011,
+    2050,
+    30
+  ]
+}

@@ -1,0 +1,213 @@
+{
+  "id": "kimmydate0001",
+  "type": 3,
+  "location": 2402,
+  "probability": 100,
+  "numberOfTimesActivated": 0,
+  "cooldownDuration": 0,
+  "lastDayActivated": 0,
+  "cubes": [
+    {
+      "id": 1,
+      "type": "text",
+      "order": 1,
+      "probability": 100,
+      "styleClass": [],
+      "text": "Kimmy opens the door looking frazzled, every line of her body tight with frustration.",
+      "character": 500
+    },
+    {
+      "id": 2,
+      "type": "text",
+      "order": 2,
+      "probability": 100,
+      "styleClass": [],
+      "text": "Oh—hey. Wait, sorry, the date. Look, bad timing. Really bad timing.",
+      "character": 9
+    },
+    {
+      "id": 3,
+      "type": "text",
+      "order": 3,
+      "probability": 100,
+      "styleClass": [],
+      "text": "Everything alright? Forget the date for tonight.",
+      "character": 1
+    },
+    {
+      "id": 4,
+      "type": "text",
+      "order": 4,
+      "probability": 100,
+      "styleClass": [],
+      "text": "Yeah, I'm fine. Just my parents... ugh.",
+      "character": 9
+    },
+    {
+      "id": 5,
+      "type": "text",
+      "order": 5,
+      "probability": 100,
+      "styleClass": [],
+      "text": "Want to talk it out?",
+      "character": 1
+    },
+    {
+      "id": 6,
+      "type": "text",
+      "order": 6,
+      "probability": 100,
+      "styleClass": [],
+      "text": "God, yes—I just hate unloading my baggage on a first date.",
+      "character": 9
+    },
+    {
+      "id": 7,
+      "type": "text",
+      "order": 7,
+      "probability": 100,
+      "styleClass": [],
+      "text": "Rain check. No pressure.",
+      "character": 1
+    },
+    {
+      "id": 8,
+      "type": "text",
+      "order": 8,
+      "probability": 100,
+      "styleClass": [],
+      "text": "She gestures you to the couch and sets down two glasses of water.",
+      "character": 500
+    },
+    {
+      "id": 9,
+      "type": "text",
+      "order": 9,
+      "probability": 100,
+      "styleClass": [],
+      "text": "Parents, huh?",
+      "character": 1
+    },
+    {
+      "id": 10,
+      "type": "text",
+      "order": 10,
+      "probability": 100,
+      "styleClass": [],
+      "text": "Yeah. They're pushing me to move back to Korea. Not exactly thrilled with my track record here.",
+      "character": 9
+    },
+    {
+      "id": 11,
+      "type": "text",
+      "order": 11,
+      "probability": 100,
+      "styleClass": [],
+      "text": "Not an option for you, I take it.",
+      "character": 1
+    },
+    {
+      "id": 12,
+      "type": "text",
+      "order": 12,
+      "probability": 100,
+      "styleClass": [],
+      "text": "Not a chance. I came here to build a career as a dancer, and I'm doing it. Maybe it's not textbook-smooth, maybe I'm improvising half of it, but I still trust myself. They can't see past the worry.",
+      "character": 9
+    },
+    {
+      "id": 13,
+      "type": "text",
+      "order": 13,
+      "probability": 100,
+      "styleClass": [],
+      "text": "Sucks, though parents usually mask worry as control.",
+      "character": 1
+    },
+    {
+      "id": 14,
+      "type": "text",
+      "order": 14,
+      "probability": 100,
+      "styleClass": [],
+      "text": "I know, it still drives me up a wall. I'm not going back to Korea to be arranged with some doctor. That's not who I am.",
+      "character": 9
+    },
+    {
+      "id": 15,
+      "type": "text",
+      "order": 15,
+      "probability": 100,
+      "styleClass": [],
+      "text": "Told them?",
+      "character": 1
+    },
+    {
+      "id": 16,
+      "type": "text",
+      "order": 16,
+      "probability": 100,
+      "styleClass": [],
+      "text": "Half of me wants to. The other half can't stomach letting them down.",
+      "character": 9
+    },
+    {
+      "id": 17,
+      "type": "text",
+      "order": 17,
+      "probability": 100,
+      "styleClass": [],
+      "text": "It'll sting at first, sure—but overbearing usually means invested. You'll get through it.",
+      "character": 1
+    },
+    {
+      "id": 18,
+      "type": "text",
+      "order": 18,
+      "probability": 100,
+      "styleClass": [],
+      "text": "Thanks for actually listening. And sorry for calling off the date.",
+      "character": 9
+    },
+    {
+      "id": 19,
+      "type": "text",
+      "order": 19,
+      "probability": 100,
+      "styleClass": [],
+      "text": "No apology needed. Honestly, getting to know the real you feels like a win.",
+      "character": 1
+    },
+    {
+      "id": 20,
+      "type": "text",
+      "order": 20,
+      "probability": 100,
+      "styleClass": [],
+      "text": "She catches you with a quick, warm kiss on the lips before seeing you out.",
+      "character": 500
+    },
+    {
+      "id": 21,
+      "type": "button",
+      "order": 21,
+      "probability": 100,
+      "styleClass": [],
+      "text": "Go home",
+      "conditions": [],
+      "cubeAction": {
+        "type": "redirection",
+        "value": "location/10"
+      }
+    }
+  ],
+  "conditions": [
+    12000035,
+    13000000,
+    2
+  ],
+  "effects": [
+    1001008,
+    32
+  ]
+}
