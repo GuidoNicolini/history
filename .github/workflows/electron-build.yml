@@ -36,15 +36,18 @@ jobs:
 
       # NUEVO: 5.5 Descargar carpeta de assets pesados comprimidos
       - name: Descargar Assets
-        # Usamos curl para descargar un archivo ZIP llamado archivos.zip y unzip para extraerlo
-        # IMPORTANTE: Reemplaza "URL_AQUI" por el enlace de descarga directa de tu archivos.zip
+        shell: bash
         run: |
-          curl -L "https://happyarchivos.storage.googleapis.com/archivos.zip?x-goog-signature=8a22db56bf4e3bbe4c295d2e8a8bd85932bb7b188b35505c91e20159d3b7b8179107339e2f5463425b57f12f3694f4c0e227241a8303f1aa8e24db7fd17d09e5b690187591ebd66fb63fda65f553c79df50732f4b97d18b45eac6ccbb0740c7f9d52b814bb9b6dec011f76925a7711ff614a8bb61e4853e4d4e25c3a4663d3026e9924bbb7c61fa7927b4d722c705dbaa4d4cf7b2e5ac033420697ff62838a4c8ae9f09c4b35f30e5e8801f7445bbfda3408d10c5f8f1a95479d9deb582786a4d5852b65d3b3a3d302acbb737151c9d6f165f48f3786aca5bf2fd34001b384d2c1d0029723a67e30696918b7d97ca25708969d69e6f2a6b61b82c7079f83276c&x-goog-algorithm=GOOG4-RSA-SHA256&x-goog-credential=signer-zip%40project-7db62ee4-e9f0-4ec2-99f.iam.gserviceaccount.com%2F20261223%2Fus-central1%2Fstorage%2Fgoog4_request&x-goog-date=20261223T174953Z&x-goog-expires=3600&x-goog-signedheaders=host" -o archivos.zip
-          # Crea el directorio public si no existe y extrae el zip dentro. 
-          # Al descomprimir se creará la carpeta public/assets porque está dentro del zip
-          unzip -o archivos.zip -d public
-          # Limpieza
-          rm archivos.zip
+          URL="https://happyarchivos.storage.googleapis.com/archivos.zip?x-goog-signature=8a22db56bf4e3bbe4c295d2e8a8bd85932bb7b188b35505c91e20159d3b7b8179107339e2f5463425b57f12f3694f4c0e227241a8303f1aa8e24db7fd17d09e5b690187591ebd66fb63fda65f553c79df50732f4b97d18b45eac6ccbb0740c7f9d52b814bb9b6dec011f76925a7711ff614a8bb61e4853e4d4e25c3a4663d3026e9924bbb7c61fa7927b4d722c705dbaa4d4cf7b2e5ac033420697ff62838a4c8ae9f09c4b35f30e5e8801f7445bbfda3408d10c5f8f1a95479d9deb582786a4d5852b65d3b3a3d302acbb737151c9d6f165f48f3786aca5bf2fd34001b384d2c1d0029723a67e30696918b7d97ca25708969d69e6f2a6b61b82c7079f83276c&x-goog-algorithm=GOOG4-RSA-SHA256&x-goog-credential=signer-zip%40project-7db62ee4-e9f0-4ec2-99f.iam.gserviceaccount.com%2F20261223%2Fus-central1%2Fstorage%2Fgoog4_request&x-goog-date=20261223T174953Z&x-goog-expires=3600&x-goog-signedheaders=host"
+          if [ "$RUNNER_OS" = "Windows" ]; then
+            curl.exe -fL "$URL" -o archivos.zip
+            powershell -NoProfile -Command "Expand-Archive -Path archivos.zip -DestinationPath public -Force"
+            rm -f archivos.zip
+          else
+            curl -fL "$URL" -o archivos.zip
+            unzip -o archivos.zip -d public
+            rm -f archivos.zip
+          fi
 
       # 6. Compilar el código fuente (ej. Angular, React, etc., si es necesario)
       - name: Build Source
@@ -53,7 +56,6 @@ jobs:
       # 7. Empaquetar Electron con electron-builder
       - name: Make/Distribute Electron App
         run: npm run dist
-
 
       # 8. Subir los archivos generados como artefactos (para poder descargarlos desde GitHub)
       - name: Upload Artifacts
@@ -64,4 +66,3 @@ jobs:
           path: |
             framework/release/*-unpacked/
             framework/release/*.zip
-
