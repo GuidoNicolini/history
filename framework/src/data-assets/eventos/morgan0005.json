@@ -1,0 +1,70 @@
+{
+  "id": "morgan0005",
+  "type": 3,
+  "location": 220,
+  "probability": 100,
+  "numberOfTimesActivated": 0,
+  "cooldownDuration": 0,
+  "lastDayActivated": 0,
+  "cubes": [
+    {
+      "id": 1,
+      "type": "text",
+      "order": 1,
+      "probability": 100,
+      "styleClass": [],
+      "text": "Upon entering the museum, Morgan approaches you with a smile.",
+      "character": 500
+    },
+    {
+      "id": 2,
+      "type": "text",
+      "order": 2,
+      "probability": 100,
+      "styleClass": [],
+      "text": "Hey, next time you're here, you wanna catch a movie together at our theater? Don't sweat it, it's on the house your support's the only reason we're still standing. Anyway, I gotta run. Dunno what's up today, but the place is packed. Good problem to have, right? Hehe. Later!",
+      "character": 12
+    },
+    {
+      "id": 3,
+      "type": "image",
+      "order": 3,
+      "probability": 100,
+      "styleClass": [],
+      "image": "assets/img/eventos/npc/morgan/morgan-invite-cinema.webp"
+    },
+    {
+      "id": 4,
+      "type": "text",
+      "order": 4,
+      "probability": 100,
+      "styleClass": [],
+      "text": "Morgan quickly heads over to a group of museum visitors.",
+      "character": 500
+    },
+    {
+      "id": 5,
+      "type": "button",
+      "order": 5,
+      "probability": 100,
+      "styleClass": [],
+      "text": "Continue",
+      "conditions": [],
+      "cubeAction": {
+        "type": "redirection",
+        "value": "location/20"
+      }
+    }
+  ],
+  "conditions": [
+    10000021,
+    13000000,
+    701,
+    3
+  ],
+  "effects": [
+    2043,
+    2002,
+    3012
+  ]
+}

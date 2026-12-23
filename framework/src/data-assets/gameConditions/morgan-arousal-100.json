@@ -1,0 +1,7 @@
+{
+  "id": 10028,
+  "type": "stat-npc",
+  "target": "12:arousal",
+  "operator": ">=",
+  "value": 100
+}

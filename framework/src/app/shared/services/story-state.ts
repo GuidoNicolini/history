@@ -25,6 +25,8 @@ export class StoryState implements ISaveable {
     'kimmy_exclusive' : false,
     'museum_donation' : 0,
     'cheat_on' : false,
+    'mayor_path' : false,
+    'morgan_infidelity' : false,
 
 
   });

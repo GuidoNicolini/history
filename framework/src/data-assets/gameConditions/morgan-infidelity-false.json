@@ -1,0 +1,7 @@
+{
+  "id": 10000033,
+  "type": "flag",
+  "target": "morgan_infidelity",
+  "operator": "==",
+  "value": "false"
+}

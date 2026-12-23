@@ -1,0 +1,7 @@
+{
+  "id": 706,
+  "type": "stat-hero",
+  "target": "charisma",
+  "operator": ">=",
+  "value": 40
+}

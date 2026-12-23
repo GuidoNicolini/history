@@ -1,0 +1,20 @@
+{
+  "id": 2401,
+  "name": "Cassie's Apartment",
+  "type": 30,
+  "images": [
+    {
+      "type": "thumbnail",
+      "url": "assets/img/locations/apartment/cassie-depa-door.webp"
+    }
+  ],
+  "url": "location/2401",
+  "backUrl": "location/240",
+  "isAvailable": true,
+  "isVisible": true,
+  "lastTimeVisited": 0,
+  "styleClass": [],
+  "conditionsAvailable": [],
+  "conditionsVisible": [],
+  "subLocations": [2431]
+}

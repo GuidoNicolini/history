@@ -1,0 +1,7 @@
+{
+  "id": 12000047,
+  "type": "activation",
+  "target": "morgan0005",
+  "operator": ">=",
+  "value": 1
+}

@@ -1,0 +1,65 @@
+{
+  "id": "depacassie0004",
+  "type": 3,
+  "location": 2431,
+  "probability": 100,
+  "numberOfTimesActivated": 0,
+  "cooldownDuration": 0,
+  "lastDayActivated": 0,
+  "cubes": [
+    {
+      "id": 1,
+      "type": "text",
+      "order": 1,
+      "probability": 100,
+      "styleClass": [],
+      "text": "With no customers waiting for their coffee, no tables to wait on, and no floors to mop, you enjoy fucking Cassie",
+      "character": 500
+    },
+    {
+      "id": 2,
+      "type": "video",
+      "order": 2,
+      "probability": 100,
+      "styleClass": [],
+      "video": "assets/videos/cassie/cassie-fun-depa-4.webm"
+    },
+    {
+      "id": 3,
+      "type": "button",
+      "order": 3,
+      "probability": 100,
+      "styleClass": [],
+      "text": "Cum",
+      "conditions": [],
+      "cubeAction": {
+        "type": "redirection",
+        "value": "location/240"
+      }
+    }
+  ],
+  "conditions": [
+    4
+  ],
+  "effects": [
+    5007,
+    4007,
+    4007,
+    4007,
+    4007,
+    4007,
+    4007,
+    4007,
+    4007,
+    4007,
+    4007,
+    2011,
+    2005,
+    2005,
+    2005,
+    2005,
+    1001006,
+    2050,
+    30
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": 2402,
+  "name": "Kimmy's Apartment",
+  "type": 30,
+  "images": [
+    {
+      "type": "thumbnail",
+      "url": "assets/img/locations/apartment/kimmy-depa-door.webp"
+    }
+  ],
+  "url": "location/2402",
+  "backUrl": "location/240",
+  "isAvailable": true,
+  "isVisible": true,
+  "lastTimeVisited": 0,
+  "styleClass": [],
+  "conditionsAvailable": [],
+  "conditionsVisible": [],
+  "subLocations": []
+}

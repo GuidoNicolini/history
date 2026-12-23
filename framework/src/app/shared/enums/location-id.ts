@@ -119,6 +119,8 @@ export enum LocationID {
   MUSEUM = 220,
 
   MUSEUM_CINEMA = 2201,
+  MUSEUM_OFFICE = 2202,
+  MUSEUM_OFFICE_FUN = 2203,
 
 
   /****** Activities Museum  *****/
@@ -146,8 +148,12 @@ export enum LocationID {
 
   DEPARMENTS = 240,
 
+  CASSIE_DEPA = 2401,
+  KIMMY_DEPA = 2402,
+
   /****** activities Departments *****/
 
+  CASSIE_DEPA_FUN_1 = 2431,
 
   /********************************** COMMERCIAL DISTRIC  *****/
 
