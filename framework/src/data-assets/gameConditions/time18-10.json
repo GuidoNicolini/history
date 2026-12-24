@@ -1,0 +1,7 @@
+{
+  "id": 2013,
+  "type": "time",
+  "target": "",
+  "operator": "between-time",
+  "value": "18:10"
+}
