@@ -71,6 +71,19 @@ export class ConditionEvaluator {
         currentValue = this.timeService.state().date;
         break;
 
+      case 'dia-semana': {
+        if (condition.value === undefined || condition.value === null || String(condition.value).trim() === '') {
+          return false;
+        }
+        const currentDay = this.timeService.state().day;
+        const allowedDays = String(condition.value)
+          .split(',')
+          .map(d => parseInt(d.trim(), 10))
+          .filter(d => !isNaN(d));
+
+        return allowedDays.includes(currentDay);
+      }
+
       case 'vip': {
         // En este caso el target estará vacío y el value será el nivel de VIP.
         // Como 'evaluate' normalmente compara currentValue con condition.value,
