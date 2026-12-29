@@ -1612,7 +1612,9 @@
     "isVisible": true,
     "lastTimeVisited": 0,
     "styleClass": [],
-    "conditionsAvailable": [],
+    "conditionsAvailable": [
+      2012
+    ],
     "conditionsVisible": [],
     "subLocations": [
       2431
@@ -1934,7 +1936,9 @@
     "isVisible": true,
     "lastTimeVisited": 0,
     "styleClass": [],
-    "conditionsAvailable": [],
+    "conditionsAvailable": [
+      2013
+    ],
     "conditionsVisible": [],
     "subLocations": []
   },
